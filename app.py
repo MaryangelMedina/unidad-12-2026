@@ -8,8 +8,8 @@ import requests
 import streamlit as st
 
 
-st.set_page_config(page_title="Evaluación · Unidad 12")
-st.title("Evaluación · Unidad 12")
+st.set_page_config(page_title="Evaluación Formativa · Unidad 12", layout="centered")
+st.title("Evaluación Formativa · Unidad 12")
 
 catalog_bytes = Path(__file__).with_name("questions_unidad_12.json").read_bytes().replace(b"\r\n", b"\n")
 catalog_hash = hashlib.sha256(catalog_bytes).hexdigest()
@@ -50,6 +50,8 @@ def api(action, **fields):
             "auth": "El token del servidor no coincide con el de Apps Script.",
             "missing": "El código no corresponde a un intento registrado.",
             "order": "El intento avanzó en otra sesión. Salí y retomalo con tu código.",
+            "config": "Revisá las propiedades de Apps Script. El API_TOKEN debe tener al menos 32 caracteres y SPREADSHEET_ID debe estar configurado.",
+            "storage": "Apps Script respondió, pero no pudo acceder a la hoja de resultados. Revisá el ID de la planilla y los permisos del despliegue.",
             "busy": "Hay otra operación en curso. Reintentá en unos segundos.",
         }
         st.error(messages.get(result.get("error"), "El servidor no pudo procesar la operación."))
@@ -59,14 +61,26 @@ def api(action, **fields):
 
 state = st.session_state
 if "progress" not in state:
+    st.subheader("Curso de Metodología y Aplicación de Radioisótopos")
+    st.caption("Fundación Escuela de Medicina Nuclear (FUESMEN)")
+    st.info("Esta actividad es formativa. La corrección inmediata te ayuda a repasar los contenidos de la Unidad 12.")
     mode = st.radio("Acceso", ["Iniciar", "Retomar"], horizontal=True)
-    with st.form("access"):
+    with st.form("access", border=False):
         if mode == "Iniciar":
-            name = st.text_input("Nombre y apellido", max_chars=120)
-            student = st.text_input("Identificador institucional", max_chars=80)
+            name = st.text_input("Apellido y nombre", max_chars=120)
+            student = st.text_input("DNI o identificador institucional", max_chars=80)
+            st.markdown(
+                "**Cómo funciona**\n\n"
+                f"- Vas a responder {len(questions)} preguntas, una por vez.\n"
+                "- Elegí una opción y presioná **Comprobar** para ver la corrección.\n"
+                "- Guardá tu código si querés retomar el intento más tarde.\n"
+                "- Al finalizar, vas a ver los aciertos totales y por tema."
+            )
+            submit_label = "Comenzar evaluación"
         else:
             resume = st.text_input("Código de intento", max_chars=32, type="password")
-        if st.form_submit_button(mode):
+            submit_label = "Retomar evaluación"
+        if st.form_submit_button(submit_label, type="primary", use_container_width=True):
             if mode == "Iniciar":
                 if not name.strip() or not student.strip():
                     st.warning("Completá ambos campos.")
@@ -128,7 +142,7 @@ with st.form(f"answer_{state.attempt_code}_{question['id']}"):
         question["prompt"], range(len(question["options"])),
         index=None, format_func=question["options"].__getitem__,
     )
-    if st.form_submit_button("Confirmar respuesta", type="primary"):
+    if st.form_submit_button("Comprobar", type="primary"):
         if option is None:
             st.warning("Elegí una opción.")
         else:
@@ -137,4 +151,5 @@ with st.form(f"answer_{state.attempt_code}_{question['id']}"):
                 state.progress = result
                 state.feedback = result["feedback"]
                 st.rerun()
+
 
