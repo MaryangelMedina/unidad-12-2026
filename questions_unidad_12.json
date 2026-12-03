@@ -1,0 +1,775 @@
+{
+  "unit": "Unidad_12_2026",
+  "questions": [
+    {
+      "id": "U12-001",
+      "topic": "Legislación",
+      "prompt": "¿Qué organismo argentino fiscaliza y licencia las actividades alcanzadas por la Ley 24.804 en materia de seguridad radiológica?",
+      "options": [
+        "Autoridad Regulatoria Nuclear",
+        "Ministerio de Transporte",
+        "Comisión Nacional de Energía Atómica"
+      ],
+      "reference": "Ley 24.804, arts. 7 y 16"
+    },
+    {
+      "id": "U12-002",
+      "topic": "Legislación",
+      "prompt": "¿Qué ley establece el marco nacional de la actividad nuclear en Argentina?",
+      "options": [
+        "Ley 19.587",
+        "Ley 24.051",
+        "Ley 24.804"
+      ],
+      "reference": "Ley 24.804, art. 1"
+    },
+    {
+      "id": "U12-003",
+      "topic": "Legislación",
+      "prompt": "¿Qué decreto reglamenta la Ley 24.804?",
+      "options": [
+        "Decreto 1338/96",
+        "Decreto 351/79",
+        "Decreto 1390/98"
+      ],
+      "reference": "Decreto 1390/98"
+    },
+    {
+      "id": "U12-004",
+      "topic": "Legislación",
+      "prompt": "¿Cuál es la norma básica de seguridad radiológica de la ARN?",
+      "options": [
+        "AR 10.16.1",
+        "AR 10.12.1",
+        "AR 10.1.1"
+      ],
+      "reference": "ARN, índice de normas regulatorias"
+    },
+    {
+      "id": "U12-005",
+      "topic": "Legislación",
+      "prompt": "¿Qué atribución regulatoria tiene la ARN según el artículo 16, inciso a)?",
+      "options": [
+        "Aprobar el presupuesto de todos los hospitales",
+        "Gestionar personalmente cada instalación licenciada",
+        "Dictar normas regulatorias en sus materias de competencia"
+      ],
+      "reference": "Ley 24.804, art. 16(a)"
+    },
+    {
+      "id": "U12-006",
+      "topic": "Legislación",
+      "prompt": "¿Qué instrumentos puede otorgar, suspender o revocar la ARN en el marco de su competencia?",
+      "options": [
+        "Licencias, permisos o autorizaciones",
+        "Habilitaciones comerciales municipales",
+        "Títulos universitarios"
+      ],
+      "reference": "Ley 24.804, art. 16"
+    },
+    {
+      "id": "U12-007",
+      "topic": "Legislación",
+      "prompt": "¿Qué función corresponde a una inspección regulatoria?",
+      "options": [
+        "Sustituir la capacitación ocupacional",
+        "Verificar el cumplimiento de requisitos aplicables",
+        "Trasladar a la ARN la operación ordinaria de la instalación"
+      ],
+      "reference": "Ley 24.804, art. 16"
+    },
+    {
+      "id": "U12-008",
+      "topic": "Legislación",
+      "prompt": "¿Qué obligación conserva el titular cuando contrata un servicio externo de protección radiológica?",
+      "options": [
+        "La responsabilidad por la seguridad radiológica de su práctica",
+        "Únicamente la guarda del contrato",
+        "Solo la responsabilidad por el pago de la factura"
+      ],
+      "reference": "AR 10.1.1, responsabilidades"
+    },
+    {
+      "id": "U12-009",
+      "topic": "Legislación",
+      "prompt": "¿Qué corresponde verificar antes de incorporar un uso que excede el alcance de la autorización otorgada?",
+      "options": [
+        "Si la habilitación de otra instalación menciona un equipo similar",
+        "Los requisitos aplicables y la autorización o modificación que corresponda",
+        "Si la compra del equipo ya fue contabilizada"
+      ],
+      "reference": "AR 10.1.1, control regulatorio"
+    },
+    {
+      "id": "U12-010",
+      "topic": "Legislación",
+      "prompt": "¿Cuál de estas medidas puede tomar la ARN frente a faltas graves en los supuestos previstos por la ley?",
+      "options": [
+        "Cancelar el título universitario del operador",
+        "Clausurar preventivamente una instalación regulada",
+        "Transferir la licencia a un proveedor sin trámite"
+      ],
+      "reference": "Ley 24.804, art. 16(i)"
+    },
+    {
+      "id": "U12-011",
+      "topic": "Legislación",
+      "prompt": "¿Qué norma específica identifica la ARN para la gestión de residuos radiactivos?",
+      "options": [
+        "AR 10.12.1",
+        "AR 10.16.1",
+        "AR 10.13.1"
+      ],
+      "reference": "ARN, índice de normas regulatorias"
+    },
+    {
+      "id": "U12-012",
+      "topic": "Legislación",
+      "prompt": "¿Qué norma específica identifica la ARN para el transporte de materiales radiactivos?",
+      "options": [
+        "AR 10.12.1",
+        "AR 10.1.1",
+        "AR 10.16.1"
+      ],
+      "reference": "ARN, índice de normas regulatorias"
+    },
+    {
+      "id": "U12-013",
+      "topic": "Legislación",
+      "prompt": "Al evaluar el cumplimiento de una instalación argentina, ¿qué documentación define sus obligaciones regulatorias?",
+      "options": [
+        "Las normas argentinas aplicables y las condiciones de su autorización",
+        "Solo las recomendaciones comerciales del fabricante",
+        "Cualquier requisito extranjero elegido por el titular"
+      ],
+      "reference": "Ley 24.804, art. 16, y AR 10.1.1"
+    },
+    {
+      "id": "U12-014",
+      "topic": "Legislación",
+      "prompt": "Si cambia el procedimiento interno de una instalación, ¿qué debe comprobar el titular antes de aplicarlo?",
+      "options": [
+        "Que el procedimiento lo haya usado alguna vez otra institución",
+        "Que el documento lleve un nuevo nombre de archivo",
+        "Que el cambio cumpla los requisitos y las condiciones regulatorias aplicables"
+      ],
+      "reference": "AR 10.1.1, responsabilidades"
+    },
+    {
+      "id": "U12-015",
+      "topic": "Legislación",
+      "prompt": "¿Qué jurisdicción establece la Ley 24.804 para la regulación y fiscalización de los aspectos de la actividad nuclear que indica?",
+      "options": [
+        "Exclusivamente provincial",
+        "Nacional",
+        "Exclusivamente municipal"
+      ],
+      "reference": "Ley 24.804, art. 1"
+    },
+    {
+      "id": "U12-016",
+      "topic": "GSR",
+      "prompt": "¿A qué se refiere GSR Part 3 del OIEA?",
+      "options": [
+        "Protección radiológica y seguridad de las fuentes de radiación",
+        "Diseño estructural de hospitales",
+        "Gestión de residuos exclusivamente"
+      ],
+      "reference": "GSR Part 3, alcance"
+    },
+    {
+      "id": "U12-017",
+      "topic": "GSR",
+      "prompt": "¿Cuándo está justificada una práctica que causa exposición?",
+      "options": [
+        "Cuando el equipo está disponible",
+        "Cuando todas las dosis estimadas son iguales",
+        "Cuando el beneficio esperado supera el detrimento radiológico"
+      ],
+      "reference": "GSR Part 3, requisito 10"
+    },
+    {
+      "id": "U12-018",
+      "topic": "GSR",
+      "prompt": "¿Qué busca la optimización de la protección?",
+      "options": [
+        "Utilizar el límite como objetivo rutinario de dosis",
+        "Reducir solamente el costo de la protección",
+        "Mantener exposiciones y su probabilidad tan bajas como sea razonablemente alcanzable, considerando factores pertinentes"
+      ],
+      "reference": "GSR Part 3, requisito 11"
+    },
+    {
+      "id": "U12-019",
+      "topic": "GSR",
+      "prompt": "¿A qué personas se aplican los límites de dosis en exposiciones planificadas según GSR Part 3?",
+      "options": [
+        "A trabajadores y público en las exposiciones correspondientes",
+        "Solo a personas atendidas en diagnóstico por imágenes",
+        "A todos los pacientes por igual durante su tratamiento"
+      ],
+      "reference": "GSR Part 3, requisito 12"
+    },
+    {
+      "id": "U12-020",
+      "topic": "GSR",
+      "prompt": "¿Qué describe una situación de exposición planificada?",
+      "options": [
+        "Una que exige medidas urgentes por un accidente",
+        "Una que surge de la operación planificada de una fuente o actividad",
+        "Una exposición que ya existe al decidir su control"
+      ],
+      "reference": "GSR Part 3, definiciones"
+    },
+    {
+      "id": "U12-021",
+      "topic": "GSR",
+      "prompt": "¿Qué describe una situación de exposición existente?",
+      "options": [
+        "Una que exige siempre una respuesta urgente",
+        "Una que surge únicamente de una nueva instalación programada",
+        "Una que ya existe cuando se toma la decisión sobre su control"
+      ],
+      "reference": "GSR Part 3, definiciones"
+    },
+    {
+      "id": "U12-022",
+      "topic": "GSR",
+      "prompt": "¿Qué distingue una situación de exposición de emergencia?",
+      "options": [
+        "Surge de un accidente u otro suceso inesperado y requiere una respuesta rápida",
+        "Se define por el uso habitual de dosímetros",
+        "Surge exclusivamente de una cita médica programada"
+      ],
+      "reference": "GSR Part 3, definiciones"
+    },
+    {
+      "id": "U12-023",
+      "topic": "GSR",
+      "prompt": "¿Qué caracteriza a una zona controlada?",
+      "options": [
+        "Corresponde a toda área con acceso público",
+        "Es un lugar donde se guardan registros administrativos",
+        "Puede requerir medidas específicas para controlar exposiciones o evitar la dispersión de contaminación"
+      ],
+      "reference": "GSR Part 3, requisito 24"
+    },
+    {
+      "id": "U12-024",
+      "topic": "GSR",
+      "prompt": "¿Qué caracteriza a una zona supervisada?",
+      "options": [
+        "Su única medida es medir dosis en pacientes",
+        "Se mantienen bajo examen las condiciones de exposición ocupacional sin requerir normalmente medidas propias de una zona controlada",
+        "Se designa únicamente cuando se detecta un accidente"
+      ],
+      "reference": "GSR Part 3, requisito 24"
+    },
+    {
+      "id": "U12-025",
+      "topic": "GSR",
+      "prompt": "¿Para qué se usa una restricción de dosis en la optimización?",
+      "options": [
+        "Como medición retrospectiva del dosímetro",
+        "Como cota prospectiva vinculada a una fuente",
+        "Como unidad de actividad radiactiva"
+      ],
+      "reference": "GSR Part 3, requisito 11"
+    },
+    {
+      "id": "U12-026",
+      "topic": "GSR",
+      "prompt": "¿Qué función cumple un nivel de referencia en una situación existente o de emergencia?",
+      "options": [
+        "Equivale a un límite de tratamiento de un paciente",
+        "Orienta la optimización de la protección",
+        "Identifica el radionucleido de una muestra"
+      ],
+      "reference": "GSR Part 3, requisitos 44 y 48"
+    },
+    {
+      "id": "U12-027",
+      "topic": "GSR",
+      "prompt": "¿Quién tiene la responsabilidad primordial de la protección y la seguridad de una actividad autorizada?",
+      "options": [
+        "La persona u organización responsable de la actividad",
+        "El fabricante del dosímetro personal",
+        "La autoridad regulatoria que fiscaliza la actividad"
+      ],
+      "reference": "GSR Part 3, requisito 4"
+    },
+    {
+      "id": "U12-028",
+      "topic": "GSR",
+      "prompt": "¿Para qué sirve la vigilancia individual de los trabajadores cuando corresponde?",
+      "options": [
+        "Para certificar la calidad diagnóstica de una imagen",
+        "Para medir directamente la actividad de todas las fuentes",
+        "Para evaluar la exposición ocupacional individual"
+      ],
+      "reference": "GSR Part 3, requisito 25"
+    },
+    {
+      "id": "U12-029",
+      "topic": "GSR",
+      "prompt": "Una instalación documenta dosis por debajo de los límites. ¿Qué debe hacer respecto de la optimización?",
+      "options": [
+        "Mantener la evaluación de medidas razonables para reducir la exposición",
+        "Usar el margen disponible como meta de exposición",
+        "Considerar cumplida automáticamente toda optimización"
+      ],
+      "reference": "GSR Part 3, requisitos 11 y 12"
+    },
+    {
+      "id": "U12-030",
+      "topic": "GSR",
+      "prompt": "¿Por qué se investigan exposiciones médicas accidentales o no intencionadas cuando corresponde?",
+      "options": [
+        "Para determinar lo ocurrido y adoptar medidas que reduzcan su repetición",
+        "Para reemplazar la calibración rutinaria de equipos",
+        "Para establecer un límite idéntico para todos los pacientes"
+      ],
+      "reference": "GSR Part 3, requisito 41"
+    },
+    {
+      "id": "U12-031",
+      "topic": "Efectos estocásticos",
+      "prompt": "¿Cuál es el ejemplo típico de efecto estocástico de la radiación ionizante?",
+      "options": [
+        "Depilación por dosis local elevada",
+        "Cáncer inducido por radiación",
+        "Eritema cutáneo agudo"
+      ],
+      "reference": "GSR Part 3, fundamentos"
+    },
+    {
+      "id": "U12-032",
+      "topic": "Efectos estocásticos",
+      "prompt": "En el modelo de protección radiológica, ¿qué magnitud del efecto estocástico aumenta con la dosis?",
+      "options": [
+        "La certeza diagnóstica individual",
+        "La probabilidad de que ocurra",
+        "La gravedad de cada caso"
+      ],
+      "reference": "GSR Part 3, fundamentos"
+    },
+    {
+      "id": "U12-033",
+      "topic": "Efectos estocásticos",
+      "prompt": "¿Qué supuesto se usa para estimar el detrimento a dosis bajas con fines de protección radiológica?",
+      "options": [
+        "Probabilidad nula para toda dosis baja",
+        "Relación lineal sin umbral como modelo de protección",
+        "Misma probabilidad a cualquier dosis"
+      ],
+      "reference": "GSR Part 3, fundamentos"
+    },
+    {
+      "id": "U12-034",
+      "topic": "Efectos estocásticos",
+      "prompt": "¿El diagnóstico de cáncer por sí solo permite atribuirlo a una exposición particular?",
+      "options": [
+        "El diagnóstico informa directamente la dosis absorbida",
+        "La atribución individual exige evidencia adicional",
+        "El diagnóstico identifica automáticamente la causa"
+      ],
+      "reference": "GSR Part 3, fundamentos"
+    },
+    {
+      "id": "U12-035",
+      "topic": "Efectos estocásticos",
+      "prompt": "¿Qué distingue típicamente a una reacción tisular de un efecto estocástico en el marco de protección?",
+      "options": [
+        "La reacción tisular solo se expresa como riesgo probabilístico independiente de la gravedad",
+        "La reacción tisular se cuantifica en becquereles",
+        "La reacción tisular presenta un umbral práctico y su gravedad puede aumentar con la dosis"
+      ],
+      "reference": "GSR Part 3, fundamentos"
+    },
+    {
+      "id": "U12-036",
+      "topic": "Efectos estocásticos",
+      "prompt": "¿Qué abarca el detrimento estocástico en los modelos de protección radiológica?",
+      "options": [
+        "Solo pérdida reversible de cabello",
+        "Cáncer y efectos hereditarios considerados en el modelo",
+        "Solo lesiones cutáneas inmediatas"
+      ],
+      "reference": "GSR Part 3, fundamentos"
+    },
+    {
+      "id": "U12-037",
+      "topic": "Blindajes",
+      "prompt": "¿Qué significa reducir la transmisión al interponer un blindaje ante una fuente externa?",
+      "options": [
+        "Acortar el período de semidesintegración de la fuente",
+        "Disminuir la fracción de radiación que atraviesa la barrera",
+        "Eliminar la necesidad de evaluar la exposición"
+      ],
+      "reference": "OIEA, manual de física radiológica"
+    },
+    {
+      "id": "U12-038",
+      "topic": "Blindajes",
+      "prompt": "¿Cómo se define la capa hemirreductora bajo las condiciones de medición especificadas?",
+      "options": [
+        "Espesor que duplica la energía de cada fotón",
+        "Distancia en la que se duplica la actividad",
+        "Espesor que reduce a la mitad la magnitud medida del haz"
+      ],
+      "reference": "OIEA, manual de física radiológica"
+    },
+    {
+      "id": "U12-039",
+      "topic": "Blindajes",
+      "prompt": "En un modelo de haz estrecho con capas hemirreductoras constantes, ¿qué fracción se transmite tras dos capas?",
+      "options": [
+        "Un octavo",
+        "Un medio",
+        "Un cuarto"
+      ],
+      "reference": "OIEA, manual de física radiológica"
+    },
+    {
+      "id": "U12-040",
+      "topic": "Blindajes",
+      "prompt": "¿Qué datos importan al evaluar la atenuación de un haz de fotones?",
+      "options": [
+        "Energía del haz, material y espesor",
+        "Nombre del operador y fecha del informe",
+        "Actividad histórica de equipos ya retirados"
+      ],
+      "reference": "OIEA, manual de física radiológica"
+    },
+    {
+      "id": "U12-041",
+      "topic": "Blindajes",
+      "prompt": "¿Qué efecto explica que la transmisión medida en haz ancho pueda superar la predicción de haz estrecho?",
+      "options": [
+        "La contribución de fotones dispersados al detector",
+        "La desintegración acelerada de la fuente",
+        "La desaparición del componente disperso"
+      ],
+      "reference": "OIEA, manual de física radiológica"
+    },
+    {
+      "id": "U12-042",
+      "topic": "Blindajes",
+      "prompt": "En radiodiagnóstico, ¿qué radiación debe controlar una barrera primaria destinada a interceptar el haz útil?",
+      "options": [
+        "Solamente la dispersión del paciente",
+        "El haz directo",
+        "Solamente la fuga del tubo"
+      ],
+      "reference": "OIEA, manual de física radiológica"
+    },
+    {
+      "id": "U12-043",
+      "topic": "Contaminación",
+      "prompt": "¿Qué significa contaminación radiactiva de una superficie?",
+      "options": [
+        "Presencia indeseada de material radiactivo en ella",
+        "Exposición a un haz externo sin depósito de material",
+        "Indicación de un dosímetro sin contexto adicional"
+      ],
+      "reference": "GSR Part 3, definiciones"
+    },
+    {
+      "id": "U12-044",
+      "topic": "Contaminación",
+      "prompt": "¿Qué unidad expresa actividad por unidad de superficie?",
+      "options": [
+        "Bq/cm²",
+        "Gy",
+        "Sv/h"
+      ],
+      "reference": "GSR Part 3, definiciones"
+    },
+    {
+      "id": "U12-045",
+      "topic": "Contaminación",
+      "prompt": "¿Qué se estima típicamente con una prueba de frotis?",
+      "options": [
+        "Contaminación removible de la superficie muestreada",
+        "Dosis efectiva acumulada del trabajador",
+        "Contaminación interna del operador"
+      ],
+      "reference": "AR 10.1.1, vigilancia"
+    },
+    {
+      "id": "U12-046",
+      "topic": "Contaminación",
+      "prompt": "¿Qué distingue a la contaminación interna de la irradiación externa?",
+      "options": [
+        "El material radiactivo se incorporó al organismo",
+        "El campo de radiación está fuera del cuerpo",
+        "La tasa de dosis externa se mide en el recinto"
+      ],
+      "reference": "GSR Part 3, definiciones"
+    },
+    {
+      "id": "U12-047",
+      "topic": "Contaminación",
+      "prompt": "¿Qué vías pueden producir incorporación de material radiactivo?",
+      "options": [
+        "Brillo ambiental e iluminación",
+        "Solo exposición a un haz de rayos X",
+        "Inhalación, ingestión o ingreso a través de una herida"
+      ],
+      "reference": "GSR Part 3, exposición ocupacional"
+    },
+    {
+      "id": "U12-048",
+      "topic": "Contaminación",
+      "prompt": "Ante una sospecha de contaminación superficial, ¿qué acción ayuda a limitar la dispersión?",
+      "options": [
+        "Abrir el área al tránsito habitual mientras se evalúa",
+        "Trasladar objetos potencialmente afectados a áreas comunes",
+        "Controlar el acceso y activar el procedimiento local"
+      ],
+      "reference": "GSR Part 3, requisito 24"
+    },
+    {
+      "id": "U12-049",
+      "topic": "Embarazo",
+      "prompt": "¿Qué se revisa en el trabajo cuando una trabajadora comunica que está embarazada?",
+      "options": [
+        "Solo los registros de vacaciones",
+        "Las condiciones de exposición y la protección del embrión o feto",
+        "Únicamente el horario de ingreso"
+      ],
+      "reference": "GSR Part 3, requisito 28"
+    },
+    {
+      "id": "U12-050",
+      "topic": "Embarazo",
+      "prompt": "¿La comunicación de un embarazo es por sí sola motivo para excluir de todo trabajo con radiación?",
+      "options": [
+        "Sí, aun sin posibles exposiciones en la tarea",
+        "La continuidad depende de condiciones adaptadas y evaluadas",
+        "Sí, hasta que finalice toda lactancia"
+      ],
+      "reference": "GSR Part 3, requisito 28"
+    },
+    {
+      "id": "U12-051",
+      "topic": "Embarazo",
+      "prompt": "¿Qué nivel general de protección se procura para el embrión o feto en el contexto ocupacional, según el OIEA?",
+      "options": [
+        "Un nivel determinado por la dosis diagnóstica del personal",
+        "Un nivel igual al límite anual ocupacional del adulto",
+        "Un nivel comparable al de miembros del público"
+      ],
+      "reference": "GSR Part 3, requisito 28"
+    },
+    {
+      "id": "U12-052",
+      "topic": "Embarazo",
+      "prompt": "¿Qué debe verificarse antes de un estudio que podría dar una dosis significativa al embrión o feto?",
+      "options": [
+        "La posibilidad de embarazo según el procedimiento del centro",
+        "Solo la fecha de la última calibración",
+        "El número de dosímetros disponibles en recepción"
+      ],
+      "reference": "GSR Part 3, requisito 39"
+    },
+    {
+      "id": "U12-053",
+      "topic": "Embarazo",
+      "prompt": "En una paciente embarazada, ¿cómo se decide sobre un examen radiológico clínicamente indicado?",
+      "options": [
+        "Cancelándolo automáticamente en todos los casos",
+        "Autorizándolo solo por disponibilidad del equipo",
+        "Evaluando su justificación y optimizando la protección"
+      ],
+      "reference": "GSR Part 3, requisitos 37–39"
+    },
+    {
+      "id": "U12-054",
+      "topic": "Embarazo",
+      "prompt": "¿Qué factores ayudan a interpretar una exposición prenatal ya ocurrida?",
+      "options": [
+        "La duración total de la cita y su costo",
+        "El número de informes administrativos emitidos",
+        "La dosis estimada al embrión o feto y la etapa gestacional"
+      ],
+      "reference": "GSR Part 3, requisitos 38–39"
+    },
+    {
+      "id": "U12-055",
+      "topic": "Embarazo",
+      "prompt": "¿Qué información puede importar antes de administrar ciertos radiofármacos a una paciente en lactancia?",
+      "options": [
+        "Únicamente el tiempo entre turnos del personal",
+        "Solo la exposición ocupacional del médico",
+        "Si amamanta y el riesgo de exposición del lactante"
+      ],
+      "reference": "GSR Part 3, requisito 39"
+    },
+    {
+      "id": "U12-056",
+      "topic": "Embarazo",
+      "prompt": "¿Qué dato es más pertinente al estimar la dosis al embrión o feto tras una radiografía?",
+      "options": [
+        "El año de graduación del técnico",
+        "El código de facturación del estudio por sí solo",
+        "La región explorada y los parámetros reales del procedimiento"
+      ],
+      "reference": "GSR Part 3, requisitos 38–39"
+    },
+    {
+      "id": "U12-057",
+      "topic": "Residuos",
+      "prompt": "¿Qué decisión debe considerarse desde que se genera un residuo radiactivo?",
+      "options": [
+        "Cómo reducir su generación y volumen en la medida practicable",
+        "Si se puede mezclar para simplificar el inventario",
+        "Qué recipiente resulta más barato, independientemente de su contenido"
+      ],
+      "reference": "GSR Part 5, requisito 8"
+    },
+    {
+      "id": "U12-058",
+      "topic": "Residuos",
+      "prompt": "¿Para qué se caracteriza un residuo radiactivo?",
+      "options": [
+        "Para cambiar el período físico del radionucleido",
+        "Para determinar propiedades relevantes para su manejo y destino",
+        "Para suprimir el seguimiento documental"
+      ],
+      "reference": "GSR Part 5, requisito 9"
+    },
+    {
+      "id": "U12-059",
+      "topic": "Residuos",
+      "prompt": "¿Por qué se segregan las corrientes de residuos al generarlas?",
+      "options": [
+        "Para homogeneizar siempre todos los materiales",
+        "Para evitar identificar los recipientes",
+        "Para aplicar un manejo compatible con sus características"
+      ],
+      "reference": "GSR Part 5, requisitos 8–10"
+    },
+    {
+      "id": "U12-060",
+      "topic": "Residuos",
+      "prompt": "¿Qué información debe conservarse para poder reconstruir el recorrido de un residuo?",
+      "options": [
+        "Solo el color exterior del envase",
+        "Identificación, características y registros de sus movimientos",
+        "El nombre comercial de un equipo sin vínculo con el residuo"
+      ],
+      "reference": "GSR Part 5, requisitos 7 y 9"
+    },
+    {
+      "id": "U12-061",
+      "topic": "Residuos",
+      "prompt": "¿Qué diferencia al almacenamiento de la disposición final en el marco del OIEA?",
+      "options": [
+        "El almacenamiento cambia automáticamente el material a residuo convencional",
+        "La disposición final es una etapa de inventario temporal",
+        "El almacenamiento prevé la recuperación posterior"
+      ],
+      "reference": "GSR Part 5, requisito 11 y definiciones"
+    },
+    {
+      "id": "U12-062",
+      "topic": "Residuos",
+      "prompt": "¿Qué verifica un criterio de aceptación de residuos?",
+      "options": [
+        "Que todos los residuos tengan idéntico radionucleido",
+        "Que las características del residuo o bulto sean compatibles con la etapa receptora",
+        "Que la evaluación del operador pueda archivarse sin revisión"
+      ],
+      "reference": "GSR Part 5, requisito 12"
+    },
+    {
+      "id": "U12-063",
+      "topic": "Residuos",
+      "prompt": "Al elegir un tratamiento para un residuo, ¿qué aspecto de las fases posteriores importa?",
+      "options": [
+        "El color del registro administrativo",
+        "La compatibilidad con las opciones de almacenamiento y disposición previstas",
+        "Solo la disponibilidad inicial de espacio"
+      ],
+      "reference": "GSR Part 5, requisito 5"
+    },
+    {
+      "id": "U12-064",
+      "topic": "Transporte",
+      "prompt": "¿Qué se busca con la contención del contenido radiactivo en un bulto?",
+      "options": [
+        "Modificar el período de semidesintegración",
+        "Limitar la liberación del material durante el transporte",
+        "Reducir la masa propia del vehículo"
+      ],
+      "reference": "OIEA SSR-6, objetivo general"
+    },
+    {
+      "id": "U12-065",
+      "topic": "Transporte",
+      "prompt": "¿Qué incluye el concepto de bulto preparado para el transporte?",
+      "options": [
+        "El embalaje y su contenido radiactivo tal como se presenta para el envío",
+        "Solo el vehículo que lo traslada",
+        "Solo los documentos de expedición"
+      ],
+      "reference": "OIEA SSR-6, definiciones"
+    },
+    {
+      "id": "U12-066",
+      "topic": "Transporte",
+      "prompt": "¿Qué representa el índice de transporte para un bulto ordinario?",
+      "options": [
+        "Un número basado en el nivel de radiación externa, usado para control durante el transporte",
+        "La masa bruta del vehículo en toneladas",
+        "La vida media del radionucleido en días"
+      ],
+      "reference": "OIEA SSR-6, definiciones y determinación del índice"
+    },
+    {
+      "id": "U12-067",
+      "topic": "Transporte",
+      "prompt": "¿Qué factor interviene en la categoría de etiquetado radiológico de un bulto?",
+      "options": [
+        "El número de kilómetros recorridos",
+        "El nivel máximo de radiación superficial y el índice de transporte aplicable",
+        "El valor comercial del contenido"
+      ],
+      "reference": "OIEA SSR-6, categorías de bultos"
+    },
+    {
+      "id": "U12-068",
+      "topic": "Transporte",
+      "prompt": "¿Qué magnitudes A1 y A2 se usan en el marco de los bultos Tipo A?",
+      "options": [
+        "Valores de actividad correspondientes a material en forma especial y en otras formas, respectivamente",
+        "Temperaturas mínima y máxima del vehículo",
+        "Dosis anual del conductor y dosis anual del público"
+      ],
+      "reference": "OIEA SSR-6, límites de actividad"
+    },
+    {
+      "id": "U12-069",
+      "topic": "Transporte",
+      "prompt": "¿Quién debe preparar la información exigida para la expedición, según corresponda?",
+      "options": [
+        "El expedidor",
+        "La estación de servicio de la ruta",
+        "El destinatario solo después de la entrega"
+      ],
+      "reference": "OIEA SSR-6, responsabilidades del expedidor"
+    },
+    {
+      "id": "U12-070",
+      "topic": "Transporte",
+      "prompt": "¿Qué debe comprobarse antes de expedir material radiactivo?",
+      "options": [
+        "La conformidad del bulto, su marcado y la documentación aplicable",
+        "Solo que la persona destinataria conozca la hora estimada",
+        "Solo que el vehículo disponga de espacio"
+      ],
+      "reference": "OIEA SSR-6, requisitos de expedición"
+    }
+  ]
+}
